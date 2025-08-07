@@ -1,0 +1,11 @@
+# Dépendances pour l'application Pyleecan JSON Viewer
+# Tkinter est inclus avec Python standard, aucune dépendance externe requise
+# Python 3.8+ requis
+
+# Aucune dépendance externe nécessaire pour cette application
+# L'application utilise uniquement les modules standard de Python :
+# - tkinter (interface graphique)
+# - json (traitement JSON)
+# - os (opérations système)
+# - typing (annotations de type)
+# - dataclasses (classes de données) 

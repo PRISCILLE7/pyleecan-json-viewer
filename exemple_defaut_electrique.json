@@ -1,0 +1,49 @@
+{
+  "name": "Machine avec Défaut Électrique",
+  "type": "SCIM",
+  "stator": {
+    "slot": {
+      "H0": 0.5,
+      "W0": 1.2,
+      "H1": 0.8,
+      "W1": 2.0,
+      "H2": 1.5,
+      "W2": 3.0
+    },
+    "winding": {
+      "Ntcoil": 12,
+      "Npcp": 1,
+      "Nslot_shift_wind": 0,
+      "resistance": 1.8,
+      "conductor": {
+        "sigma": 3.5e7
+      }
+    },
+    "Ntcoil": 12
+  },
+  "rotor": {
+    "hole": [
+      {
+        "H0": 0.3,
+        "W0": 0.8,
+        "H1": 0.6,
+        "W1": 1.5,
+        "H2": 1.0,
+        "W2": 2.2
+      }
+    ],
+    "lamination": {
+      "L1": 0.35,
+      "Kf1": 0.95
+    }
+  },
+  "frame": {
+    "Rint": 0.0625,
+    "Rext": 0.075,
+    "Lfra": 0.175
+  },
+  "shaft": {
+    "Drsh": 0.01,
+    "Lshaft": 0.17
+  }
+} 
